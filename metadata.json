@@ -1,0 +1,6 @@
+{
+  "name": "SQLite SQL REPL & Estudo",
+  "description": "Um ambiente interativo e visual para aprender e praticar SQL com SQLite direto no navegador. Inclui editor REPL, visualizador de diagramas de relação (ERD) interativo, tabelas dinâmicas e desafios práticos estruturados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
